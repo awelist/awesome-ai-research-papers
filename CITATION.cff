@@ -1,21 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this curated list, please cite it using the metadata below."
 title: "Awesome AI Research Papers"
-abstract: "A curated list of important, influential, and useful artificial intelligence research papers, organized to help readers discover foundational work, emerging areas, and practical research directions across AI."
+message: "If you reference this curated list, please cite it as below."
+type: dataset
 authors:
-  - family-names: "Himpfen"
-    given-names: "Brandon"
-license: "CC0-1.0"
-repository-code: "https://github.com/brandonhimpfen/awesome-ai-research-papers"
-keywords:
-  - artificial intelligence
-  - AI
-  - machine learning
-  - deep learning
-  - large language models
-  - natural language processing
-  - computer vision
-  - reinforcement learning
-  - AI research
-  - awesome list
-  - research papers
+  - family-names: Himpfen
+    given-names: Brandon
+repository-code: "https://github.com/awelist/awesome-ai-research-papers"
+url: "https://github.com/awelist/awesome-ai-research-papers"
+license: CC0-1.0
+version: "2.2.1"
+date-released: "2026-12-28"
